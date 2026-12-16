@@ -47,7 +47,7 @@ pip install -r requirements.txt
 
 ## Reproducing the results
 Results were produced with Python 3.14 and the library versions pinned in `requirements.txt`.
-Run everything in order with `python run_all.py` (about one hour; scripts run one at a time), or step by step:
+Run everything in order with `python run_all.py`, or step by step:
 ```
 python verify_simulator.py
 python build_dataset.py

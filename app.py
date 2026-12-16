@@ -2,7 +2,6 @@
 
 Pages: Order Risk Predictor (RQ1), Why is it late? (RQ4), Scenario Simulator (RQ2/RQ3),
 Visibility Value (RQ2), Model Performance & Trust (RQ1/RQ3).
-Start with:  streamlit run app.py
 """
 import importlib
 import math

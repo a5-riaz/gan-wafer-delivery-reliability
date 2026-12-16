@@ -1,6 +1,4 @@
-"""Regenerate every dataset, result table and figure in the order used for the report.
-Run: python run_all.py        (about 45-60 minutes; scripts run one at a time)
-"""
+"""Regenerate every dataset, result table and figure in the order used for the report."""
 import subprocess
 import sys
 import time

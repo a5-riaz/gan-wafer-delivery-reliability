@@ -34,6 +34,7 @@ if __name__ == "__main__":
     dist = pd.concat(runs, axis=1).mean(axis=1)
     print("\nRuns needed per order (share of orders):")
     print(dist.round(3).to_string())
-    expected = 2.4 * (dist * dist.index).sum() / sim.YIELD * (8 + sim.OVERHEAD_HOURS) / 24
+    expected = (sim.ORDERS_PER_DAY * (dist * dist.index).sum() / sim.YIELD
+                * (sum(sim.RUN_HOURS) / 2 + sim.OVERHEAD_HOURS) / 24)
     print(f"\nAnalytical check: {expected:.2f} reactor-days of growth demanded per day "
           f"vs {sim.N_REACTORS} reactors -> {expected / sim.N_REACTORS:.1%} utilisation before maintenance")
